@@ -4,6 +4,8 @@ http://www.rkblog.rk.edu.pl/w/p/address-geocoding-geopy/
 
 https://github.com/geopy/geopy
 
+https://github.com/caioariede/django-location-field
+
 ## Como estender a classe de usuário padrão do django:
 
 https://simpleisbetterthancomplex.com/tutorial/2016/07/22/how-to-extend-django-user-model.html#onetoone
